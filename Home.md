@@ -1,3 +1,3 @@
 # Welcome to the mage-bundle wiki!
 
-Here you'll find all the templates available within the module.
+Here you'll find all the templates defined in the module.
