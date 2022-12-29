@@ -1,6 +1,41 @@
 # Welcome to the mage-bundle wiki!
 
 ## Here you'll find all the templates defined in the module.
+
+[Adminhtml Controller Templates](https://github.com/ctasca/mage-bundle/wiki/Adminhtml-Controller-Templates)
+
+[Api Interfaces Templates](https://github.com/ctasca/mage-bundle/wiki/Api-Interfaces-Templates)
+
+[Block Templates](https://github.com/ctasca/mage-bundle/wiki/Block-Templates)
+
+[XML Templates](https://github.com/ctasca/mage-bundle/wiki/Company-Module-etc-XML-Templates)
+
+[Console Command Templates](https://github.com/ctasca/mage-bundle/wiki/Console-Command-Templates)
+
+[Cron Templates](https://github.com/ctasca/mage-bundle/wiki/Cron-Templates)
+
+[CustomerData Templates](https://github.com/ctasca/mage-bundle/wiki/Customer-Data-Templates)
+
+[Data Patch Templates](https://github.com/ctasca/mage-bundle/wiki/Data-Patch-Templates)
+
+[Helper Templates](https://github.com/ctasca/mage-bundle/wiki/Helper-Templates)
+
+[Model Set Templates (Model, ResourceModel and Collection)](https://github.com/ctasca/mage-bundle/wiki/Model-Set-Templates)
+
+[Model Templates](https://github.com/ctasca/mage-bundle/wiki/Model-Templates)
+
+[New Module Templates](https://github.com/ctasca/mage-bundle/wiki/New-Module-Templates)
+
+[Observer Templates](https://github.com/ctasca/mage-bundle/wiki/Observer-Templates)
+
+[Plugin Templates](https://github.com/ctasca/mage-bundle/wiki/Plugin-Templates)
+
+[Schema Patch Templates](https://github.com/ctasca/mage-bundle/wiki/Schema-Patch-Templates)
+
+[Standard Controller Templates](https://github.com/ctasca/mage-bundle/wiki/Standard-Controller-Templates)
+
+[ViewModel Templates](https://github.com/ctasca/mage-bundle/wiki/View-Model-Templates)
+
 ### Result after checking the module's code against Magento 2 coding standards.
 
 ![Screenshot 2022-12-29 at 15 26 50](https://user-images.githubusercontent.com/1621171/209967448-0cba4235-a5d5-4735-8793-118244ba706f.png)
