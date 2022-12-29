@@ -1,7 +1,7 @@
 # Welcome to the mage-bundle wiki!
 
 ## Here you'll find all the templates defined in the module.
-### Result after checking the module against Magento 2 coding standards.
+### Result after checking the module's code against Magento 2 coding standards.
 
 ![Screenshot 2022-12-29 at 15 26 50](https://user-images.githubusercontent.com/1621171/209967448-0cba4235-a5d5-4735-8793-118244ba706f.png)
 
