@@ -1,3 +1,21 @@
 # Welcome to the mage-bundle wiki!
 
 Here you'll find all the templates defined in the module.
+
+## Commands Screenshots
+
+![Screenshot 2022-12-29 at 11 13 58](https://user-images.githubusercontent.com/1621171/209937018-41688a5a-2a9b-45d2-81fd-39c82a52ae8c.png)
+
+![Screenshot 2022-12-29 at 11 17 09](https://user-images.githubusercontent.com/1621171/209937402-1cb9da6c-7f95-4d3a-84ce-b1728cd26b71.png)
+
+![Screenshot 2022-12-29 at 11 18 11](https://user-images.githubusercontent.com/1621171/209937418-15eaf99a-e75e-4473-9dc0-0330a34f7933.png)
+
+![Screenshot 2022-12-29 at 11 21 08](https://user-images.githubusercontent.com/1621171/209937749-841b75a7-0616-4f8c-9dca-ad9490e52ad8.png)
+
+![Screenshot 2022-12-29 at 11 23 26](https://user-images.githubusercontent.com/1621171/209938023-4a2d157f-4311-4c95-87da-490efba35696.png)
+
+![Screenshot 2022-12-29 at 11 25 34](https://user-images.githubusercontent.com/1621171/209938252-ace1d93e-bf60-4b29-adf4-039b36421bf4.png)
+
+![Screenshot 2022-12-29 at 11 26 54](https://user-images.githubusercontent.com/1621171/209938416-d92e27c8-a7dd-4842-b368-0e6f62b0a0f6.png)
+
+![Screenshot 2022-12-29 at 11 28 51](https://user-images.githubusercontent.com/1621171/209938643-528cc941-3c79-4fba-bcb0-7c0624ab8452.png)
