@@ -1,5 +1,5 @@
 # jquery-widget
-## basic-jquery-widget.tpl
+## basic-jquery-widget.tpl.jst
 ```
 define([
     'jquery'
@@ -27,7 +27,7 @@ define([
 })
 
 ```
-## jquery-widget-with-ajax-get.tpl
+## jquery-widget-with-ajax-get.tpl.jst
 ```
 define([
     'jquery'
@@ -66,7 +66,7 @@ define([
     return $.{{widget_name}};
 })
 ```
-## jquery-widget-with-ajax-post.tpl
+## jquery-widget-with-ajax-post.tpl.jst
 ```
 define([
     'jquery'
@@ -107,7 +107,7 @@ define([
     return $.{{widget_name}};
 })
 ```
-## jquery-widget-with-storage-post.tpl
+## jquery-widget-with-storage-post.tpl.jst
 ```
 define([
     'jquery',
@@ -154,7 +154,7 @@ define([
 })
 ```
 # ui-component
-## basic-ui-component.tpl
+## basic-ui-component.tpl.jst
 ```
 define([
     'uiComponent'
