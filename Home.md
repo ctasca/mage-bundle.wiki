@@ -4,7 +4,7 @@
 
 [Adminhtml Controller Templates](https://github.com/ctasca/mage-bundle/wiki/Adminhtml-Controller-Templates)
 
-[Api Interfaces Templates](https://github.com/ctasca/mage-bundle/wiki/Api-Interfaces-Templates)
+[Api Interface Templates](https://github.com/ctasca/mage-bundle/wiki/Api-Interfaces-Templates)
 
 [Block Templates](https://github.com/ctasca/mage-bundle/wiki/Block-Templates)
 
