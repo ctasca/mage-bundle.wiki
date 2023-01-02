@@ -43,7 +43,7 @@
 
 ## Some Commands Screenshots
 
-![Screenshot 2022-12-29 at 11 13 58](https://user-images.githubusercontent.com/1621171/209937018-41688a5a-2a9b-45d2-81fd-39c82a52ae8c.png)
+![Screenshot 2023-01-02 at 16 06 08](https://user-images.githubusercontent.com/1621171/210249144-8ddbcb71-bedd-4e9e-b9b4-98d93b13187c.png)
 
 ![Screenshot 2022-12-29 at 11 17 09](https://user-images.githubusercontent.com/1621171/209937402-1cb9da6c-7f95-4d3a-84ce-b1728cd26b71.png)
 
