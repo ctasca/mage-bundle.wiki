@@ -8,7 +8,7 @@
 
 [Block Templates](https://github.com/ctasca/mage-bundle/wiki/Block-Templates)
 
-[XML Templates](https://github.com/ctasca/mage-bundle/wiki/Company-Module-etc-XML-Templates)
+[XML Templates](https://github.com/ctasca/mage-bundle/wiki/etc-XML-Templates)
 
 [Console Command Templates](https://github.com/ctasca/mage-bundle/wiki/Console-Command-Templates)
 
