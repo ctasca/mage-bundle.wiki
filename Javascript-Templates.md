@@ -172,3 +172,19 @@ define([
     });
 });
 ```
+# Js Mixin
+## jquery-validation-mixin.tpl.jst
+```
+define(['jquery'], function($) {
+    'use strict';
+
+     return function() {
+        $.validator.addMethod(
+            'validate-something',
+            function(value, element) {
+
+            }
+        );
+    }
+});
+```
