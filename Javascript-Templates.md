@@ -172,7 +172,7 @@ define([
     });
 });
 ```
-# Js Mixin
+# mixin
 ## jquery-validation-mixin.tpl.jst
 ```
 define(['jquery'], function($) {
