@@ -34,6 +34,8 @@
 
 [Plugin Templates](https://github.com/ctasca/mage-bundle/wiki/Plugin-Templates)
 
+[Repository Templates](https://github.com/ctasca/mage-bundle/wiki/Repository-Templates)
+
 [Schema Patch Templates](https://github.com/ctasca/mage-bundle/wiki/Schema-Patch-Templates)
 
 [Standard Controller Templates](https://github.com/ctasca/mage-bundle/wiki/Standard-Controller-Templates)
