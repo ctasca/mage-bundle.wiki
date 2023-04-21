@@ -42,10 +42,6 @@
 
 [ViewModel Templates](https://github.com/ctasca/mage-bundle/wiki/View-Model-Templates)
 
-### Result after checking the module's code against Magento 2 coding standards.
-
-![Screenshot 2022-12-29 at 15 26 50](https://user-images.githubusercontent.com/1621171/209967448-0cba4235-a5d5-4735-8793-118244ba706f.png)
-
 ### Result after running <code>composer run-script post-install-cmd</code>
 
 ![Screenshot 2023-01-04 at 12 12 13](https://user-images.githubusercontent.com/1621171/210543582-5e1e3fa3-caf5-44c6-bae3-2b2caf15a09b.png)
