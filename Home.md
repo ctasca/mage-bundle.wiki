@@ -18,6 +18,8 @@
 
 [Data Patch Templates](https://github.com/ctasca/mage-bundle/wiki/Data-Patch-Templates)
 
+[Exception Templates](https://github.com/ctasca/mage-bundle/wiki/Exception-Templates)
+
 [Helper Templates](https://github.com/ctasca/mage-bundle/wiki/Helper-Templates)
 
 [Javascript Templates](https://github.com/ctasca/mage-bundle/wiki/Javascript-Templates)
