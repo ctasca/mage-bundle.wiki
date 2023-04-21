@@ -22,6 +22,8 @@
 
 [Javascript Templates](https://github.com/ctasca/mage-bundle/wiki/Javascript-Templates)
 
+[Logger Templates](https://github.com/ctasca/mage-bundle/wiki/Logger-Templates)
+
 [Model Set Templates (Model, ResourceModel and Collection)](https://github.com/ctasca/mage-bundle/wiki/Model-Set-Templates)
 
 [Model Templates](https://github.com/ctasca/mage-bundle/wiki/Model-Templates)
